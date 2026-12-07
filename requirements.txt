@@ -5,4 +5,4 @@ matplotlib
 joblib
 scikit-learn==1.9.0
 tpot==1.1.0
-setuptools<81setuptools<81
+setuptools<81
