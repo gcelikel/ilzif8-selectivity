@@ -1,0 +1,36 @@
+{
+ "run": "/Users/e193423/Library/Mobile Documents/com~apple~CloudDocs/work/il_zif8/ml/select/v1.0/runs_051226/20261206_024306",
+ "tag": "anion_buildfree_tpot_s42",
+ "models": {
+  "CO2": {
+   "file": "uptake_CO2.joblib",
+   "features": [
+    "IL_loading_wt%",
+    "IL_MW_amu",
+    "hal_mmol_g",
+    "wF_IL",
+    "IL_HOMO_eV",
+    "y_CO2",
+    "T_K",
+    "P_bar"
+   ],
+   "target": "log10 N_CO2 (mol/kg)",
+   "source": "pipeline_full_CO2_anion_buildfree_tpot_s42.joblib"
+  },
+  "H2": {
+   "file": "uptake_H2.joblib",
+   "features": [
+    "IL_loading_wt%",
+    "IL_MW_amu",
+    "hal_mmol_g",
+    "wF_IL",
+    "IL_HOMO_eV",
+    "y_CO2",
+    "T_K",
+    "P_bar"
+   ],
+   "target": "log10 N_H2 (mol/kg)",
+   "source": "pipeline_full_H2_anion_buildfree_tpot_s42.joblib"
+  }
+ }
+}
